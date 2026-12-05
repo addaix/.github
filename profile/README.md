@@ -37,3 +37,14 @@ Making it easier to make AI-enabled applications: open-source Python (and some T
 * [penlike](https://github.com/addaix/penlike): model how an author writes
 * [ideadump](https://github.com/addaix/ideadump): capture and research ideas
 
+
+## Running a fleet of agents
+
+* [crowsnest](https://github.com/addaix/crowsnest): one session that watches your other Claude Code sessions
+* [openloops](https://github.com/addaix/openloops): what your sessions were doing, and what they still owe you
+* [annals](https://github.com/addaix/annals): an in-tray where agents publish documents for you to read
+* [xa](https://github.com/addaix/xa): manage Claude Code sessions across projects and machines
+* [correspond](https://github.com/addaix/correspond): one channel facade for agents (GitHub, email, push, chat)
+* [hatchway](https://github.com/addaix/hatchway): a narrow, logged opening for outside agents
+* [equerry](https://github.com/addaix/equerry): an organisation layer for a fleet of coding agents
+* [beaconry](https://github.com/addaix/beaconry): monitoring notifications that remember what they said and why
