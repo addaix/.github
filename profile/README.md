@@ -1,5 +1,7 @@
 # Addaix
 
+**The organisation layer for your agents. Any harness. Correct it once.**
+
 Open-source tools for one person running a fleet of AI coding agents: an agent control plane at personal scale, and the means to improve it from its own record.
 
 We don't make another assistant. These Python (and some TypeScript) packages work with the ones you already use: Claude Code, and Claude's chat and voice apps through a connector you can serve with [hatchway](https://github.com/addaix/hatchway), which calls only an allowlist of commands. What they add works across sessions on several machines and accounts: what each session is doing, what it still owes you, results you read on your phone, and scheduled work. The fleet also watches itself. [astern](https://github.com/addaix/astern) mines past sessions for what keeps going wrong, and a [fix-at-source](https://github.com/addaix/equerry/tree/main/.claude/skills/fix-at-source) skill writes each correction back where it came from: a skill, a check or a test.
@@ -51,6 +53,7 @@ Models, prompts, context and retrieval.
 * [ef](https://github.com/addaix/ef), [app_ef](https://github.com/addaix/app_ef): embeddings flow, from a corpus to ranked context
 * [imbed](https://github.com/addaix/imbed): tools to work with embeddings
 * [raglab](https://github.com/addaix/raglab): tools to make RAG-based applications
+* [ocracy](https://github.com/addaix/ocracy): one facade over many OCR engines, local and cloud, with a catalogue to choose between them
 
 ---
 
